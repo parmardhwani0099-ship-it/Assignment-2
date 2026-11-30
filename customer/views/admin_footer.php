@@ -1,0 +1,1 @@
+</main><footer class="admin-footer">Customer Loyalty Rewards System <span>·</span> Secure administration</footer></div></div><script src="<?= e(APP_URL) ?>/assets/js/admin.js" defer></script></body></html>
